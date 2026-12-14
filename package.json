@@ -26,7 +26,7 @@
   "homepage": "https://github.com/Adslot/eslint-config-adslot#readme",
   "scripts": {
     "test": "eslint index.js -c index.js --rule 'import/no-unresolved: off'",
-    "postversion": "git push -u origin $(git rev-parse --abbrev-ref HEAD) --follow-tags && npm publish && echo '…released.'",
+    "postversion": "git push -u origin $(git rev-parse --abbrev-ref HEAD) --follow-tags && echo '…tagged, npm publish runs in GitHub Actions.'",
     "preversion": "echo 'Releasing…' && npm ci",
     "release:major": "npm version major -m 'build: release major version %s'",
     "release:minor": "npm version minor -m 'build: release minor version %s'",
